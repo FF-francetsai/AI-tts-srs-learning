@@ -189,181 +189,181 @@ window.DAILY_TERM_POOL = [
  {
   "zh": "多模態人工智慧",
   "en": "Multimodal Artificial Intelligence",
-  "def": "能同時理解與處理文字、影像、聲音等多種資料的 AI。",
+  "def": "能同時理解與處理文字、影像、聲音等多種資料的AI。",
   "stage": 2
  },
  {
   "zh": "歐盟人工智慧法案",
   "en": "EU AI Act",
-  "def": "歐盟依風險分級管理 AI 系統的法規，高風險應用要求最嚴。",
+  "def": "歐盟依風險等級規範AI開發與使用的法律。",
   "stage": 2
  },
  {
   "zh": "監理沙盒",
   "en": "Regulatory Sandbox",
-  "def": "讓創新服務在受控範圍內先試行，暫時放寬部分法規限制。",
+  "def": "在受控範圍內放寬法規，讓新技術先行試驗的機制。",
   "stage": 2
  },
  {
-  "zh": "遞歸神經網路",
-  "en": "Recurrent Neural Network",
-  "def": "能記住前面輸入、適合處理文字或時間序列的神經網路。",
+  "zh": "長短期記憶網路",
+  "en": "Long Short-Term Memory",
+  "def": "用閘門控制記憶保留，擅長處理長序列資料的神經網路。",
   "stage": 2
  },
  {
   "zh": "物件偵測",
   "en": "Object Detection",
-  "def": "在影像中找出物體位置並標出類別，例如框出行人與車輛。",
-  "stage": 2
- },
- {
-  "zh": "光學字元辨識",
-  "en": "Optical Character Recognition",
-  "def": "把圖片或掃描檔中的文字轉成可編輯的電子文字。",
+  "def": "在影像中找出物體位置並判斷類別的技術。",
   "stage": 2
  },
  {
   "zh": "命名實體識別",
   "en": "Named Entity Recognition",
-  "def": "從文字中找出人名、地名、機構名等特定專有名詞。",
+  "def": "從文字中找出人名、地名、機構等專有名詞。",
   "stage": 2
  },
  {
   "zh": "邊緣人工智慧",
   "en": "Edge AI",
-  "def": "在手機、感測器等裝置端直接執行 AI，不必全靠雲端。",
+  "def": "在裝置端就近執行AI運算，降低延遲與傳輸需求。",
   "stage": 2
  },
  {
   "zh": "知識圖譜",
   "en": "Knowledge Graph",
-  "def": "以節點與關係連結各種知識，讓機器能理解事物關聯。",
+  "def": "以節點與關係表示知識，方便查詢與推理的結構。",
   "stage": 2
  },
  {
   "zh": "可行性評估",
   "en": "Feasibility Study",
-  "def": "在專案啟動前評估技術、資料、資源與效益是否可行。",
+  "def": "專案前評估技術、資料、資源與效益是否可行。",
   "stage": 2
  },
  {
-  "zh": "變革管理",
-  "en": "Change Management",
-  "def": "協助組織與員工順利接受新流程或新系統的管理方法。",
+  "zh": "利害關係人分析",
+  "en": "Stakeholder Analysis",
+  "def": "盤點受專案影響者的需求與影響力以規劃溝通。",
   "stage": 2
  },
  {
-  "zh": "推論",
-  "en": "Inference",
-  "def": "用訓練好的模型對新資料做出預測或產生結果的過程。",
+  "zh": "容器化",
+  "en": "Containerization",
+  "def": "把程式與相依環境打包成容器，到哪都能一致執行。",
+  "stage": 2
+ },
+ {
+  "zh": "推論延遲",
+  "en": "Inference Latency",
+  "def": "模型從收到輸入到產出結果所花的時間。",
   "stage": 2
  },
  {
   "zh": "機器學習營運",
   "en": "Machine Learning Operations",
-  "def": "把模型開發、部署、監控與更新流程化的實務做法。",
+  "def": "讓模型開發、部署、監控與更新自動化的實務方法。",
   "stage": 2
  },
  {
   "zh": "A/B 測試",
   "en": "A/B Testing",
-  "def": "把使用者分兩組比較兩種版本，用數據判斷哪個效果較好。",
+  "def": "同時上線兩個版本，比較實際成效再決定採用哪個。",
   "stage": 2
  },
  {
   "zh": "模型壓縮",
   "en": "Model Compression",
-  "def": "用量化、剪枝等方式縮小模型，讓它跑得更快更省資源。",
-  "stage": 2
- },
- {
-  "zh": "向量嵌入",
-  "en": "Vector Embedding",
-  "def": "把文字或圖片轉成數字向量，意思相近的向量距離也相近。",
+  "def": "以量化、剪枝等方式縮小模型，加快推論並省資源。",
   "stage": 2
  },
  {
   "zh": "向量資料庫",
   "en": "Vector Database",
-  "def": "專門儲存與快速搜尋向量的資料庫，常用於 RAG 檢索。",
+  "def": "儲存向量並快速找出語意相近內容的資料庫。",
   "stage": 2
  },
  {
   "zh": "代理人人工智慧",
   "en": "Agentic AI",
-  "def": "能自行規劃步驟、使用工具並完成目標任務的 AI。",
+  "def": "能自行規劃步驟、使用工具完成目標的AI系統。",
   "stage": 2
  },
  {
   "zh": "模型上下文協定",
   "en": "Model Context Protocol",
-  "def": "讓 AI 模型以統一方式連接外部工具與資料來源的開放協定。",
+  "def": "讓AI模型以統一方式連接外部工具與資料的協定。",
   "stage": 2
  },
  {
   "zh": "函式調用",
   "en": "Function Calling",
-  "def": "讓語言模型輸出結構化指令，去呼叫程式函式或外部 API。",
+  "def": "模型依需求產生結構化參數去呼叫外部程式功能。",
   "stage": 2
  },
  {
-  "zh": "預訓練",
-  "en": "Pre-training",
-  "def": "先用大量通用資料訓練模型打底，之後再針對任務微調。",
+  "zh": "指令微調",
+  "en": "Instruction Fine-tuning",
+  "def": "用指令與回答範例再訓練模型，使其更會聽從指示。",
+  "stage": 2
+ },
+ {
+  "zh": "模型退化",
+  "en": "Model Degradation",
+  "def": "模型上線後因資料改變，準確度隨時間下降。",
   "stage": 2
  },
  {
   "zh": "影子人工智慧",
   "en": "Shadow AI",
-  "def": "員工未經公司核准私自使用的 AI 工具，可能造成資料外洩。",
-  "stage": 2
- },
- {
-  "zh": "對齊",
-  "en": "Alignment",
-  "def": "讓 AI 的行為符合人類意圖與價值觀，避免有害輸出。",
+  "def": "員工未經核准私自使用AI工具，帶來資安與合規風險。",
   "stage": 2
  },
  {
   "zh": "人工智慧治理",
   "en": "AI Governance",
-  "def": "以政策、流程與責任分工，確保 AI 被安全合規地使用。",
+  "def": "確保AI開發使用合法、公平、可問責的制度與流程。",
   "stage": 2
  },
  {
-  "zh": "模型偏見",
-  "en": "Model Bias",
-  "def": "模型因訓練資料不均等，對特定族群產生不公平的判斷。",
+  "zh": "混合檢索增強生成",
+  "en": "Hybrid RAG",
+  "def": "結合關鍵字與語意檢索找資料，再交給模型生成回答。",
+  "stage": 2
+ },
+ {
+  "zh": "KV 快取",
+  "en": "KV Cache",
+  "def": "保存已算過的注意力鍵值，避免重算以加快生成。",
+  "stage": 2
+ },
+ {
+  "zh": "投機性解碼",
+  "en": "Speculative Decoding",
+  "def": "小模型先猜多個字，大模型一次驗證，加快生成速度。",
+  "stage": 2
+ },
+ {
+  "zh": "藍綠部署",
+  "en": "Blue-Green Deployment",
+  "def": "新舊兩套環境並存，切換流量上線，出錯可立即退回。",
   "stage": 2
  },
  {
   "zh": "視覺變換器",
   "en": "Vision Transformer",
-  "def": "把圖片切成小塊當成序列，用 Transformer 做影像辨識。",
-  "stage": 2
- },
- {
-  "zh": "語音合成 (TTS)",
-  "en": "Text-to-Speech",
-  "def": "把文字轉成自然的人聲語音。",
+  "def": "把影像切成小塊，用Transformer架構辨識影像。",
   "stage": 2
  },
  {
   "zh": "資料漂移",
   "en": "Data Drift",
-  "def": "上線後輸入資料的分布和訓練時不同，導致模型變不準。",
+  "def": "上線後輸入資料分布與訓練時不同，影響模型表現。",
   "stage": 2
  },
  {
-  "zh": "小語言模型",
-  "en": "Small Language Model",
-  "def": "參數較少、成本低、可在本機或裝置端執行的語言模型。",
-  "stage": 2
- },
- {
-  "zh": "推理與行動框架",
-  "en": "ReAct (Reasoning and Acting)",
-  "def": "讓模型交替思考與呼叫工具，邊推理邊行動來解題。",
+  "zh": "風險緩解",
+  "en": "Mitigation",
+  "def": "採取措施降低風險發生機率或影響程度。",
   "stage": 2
  },
  {
