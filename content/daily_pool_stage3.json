@@ -1,212 +1,212 @@
 [
  {
-  "id": "14",
-  "zh": "負責任的人工智慧",
-  "en": "Responsible AI",
-  "def": "開發與使用 AI 時兼顧安全、公平、透明與問責的原則。",
+  "id": "33",
+  "zh": "擷取轉換載入",
+  "en": "Extract, Transform, Load",
+  "def": "把資料從來源取出、整理轉換後，存入目標系統的流程",
   "stage": 3
  },
  {
-  "id": "15",
-  "zh": "可解釋人工智慧",
-  "en": "Explainable AI",
-  "def": "讓人看得懂 AI 為什麼做出某個判斷的技術與方法。",
-  "stage": 3
- },
- {
-  "id": "21",
-  "zh": "演算法偏見",
-  "en": "Algorithmic Bias",
-  "def": "演算法對特定族群產生系統性不公平結果的現象。",
-  "stage": 3
- },
- {
-  "id": "26",
-  "zh": "差分隱私",
-  "en": "Differential Privacy",
-  "def": "在資料中加入適量雜訊，保護個人隱私又能做統計分析。",
-  "stage": 3
- },
- {
-  "id": "27",
-  "zh": "聯邦學習",
-  "en": "Federated Learning",
-  "def": "資料留在各自裝置，只交換模型參數來共同訓練模型。",
+  "id": "300",
+  "zh": "資料血緣",
+  "en": "Data Lineage",
+  "def": "記錄資料從哪裡來、經過哪些處理、流到哪裡去",
   "stage": 3
  },
  {
   "id": "38",
   "zh": "特徵工程",
   "en": "Feature Engineering",
-  "def": "從原始資料中挑選、轉換或創造對模型有用的特徵。",
+  "def": "把原始資料加工成模型更容易學習的輸入欄位",
   "stage": 3
  },
  {
-  "id": "50",
-  "zh": "隨機森林",
-  "en": "Random Forest",
-  "def": "結合多棵決策樹投票的模型，穩定又不易過度擬合。",
+  "id": "37",
+  "zh": "插補法",
+  "en": "Imputation",
+  "def": "用合理的估計值填補資料中缺漏的部分",
   "stage": 3
  },
  {
-  "id": "52",
-  "zh": "損失函數",
-  "en": "Loss Function",
-  "def": "衡量模型預測和正確答案差距的函數，訓練時要讓它變小。",
+  "id": "295",
+  "zh": "特徵縮放",
+  "en": "Feature Scaling",
+  "def": "把不同單位的數值調整到相近範圍，避免大數字主導",
   "stage": 3
  },
  {
-  "id": "53",
-  "zh": "過度擬合",
-  "en": "Overfitting",
-  "def": "模型把訓練資料背得太熟，遇到新資料反而表現變差。",
+  "id": "296",
+  "zh": "獨熱編碼",
+  "en": "One-Hot Encoding",
+  "def": "把類別轉成只有一格是 1、其餘是 0 的向量",
   "stage": 3
  },
  {
-  "id": "55",
-  "zh": "正則化",
-  "en": "Regularization",
-  "def": "在訓練中加入懲罰項限制模型複雜度，降低過度擬合。",
+  "id": "267",
+  "zh": "合成少數類過採樣技術",
+  "en": "Synthetic Minority Over-sampling Technique",
+  "def": "在少數類別樣本之間產生新樣本，改善資料不平衡",
   "stage": 3
  },
  {
-  "id": "56",
-  "zh": "超參數",
-  "en": "Hyperparameter",
-  "def": "訓練前由人設定的參數，例如學習率與批次大小。",
+  "id": "98",
+  "zh": "假設檢定",
+  "en": "Hypothesis Testing",
+  "def": "用樣本數據判斷某個假設是否有足夠證據推翻",
   "stage": 3
  },
  {
-  "id": "57",
-  "zh": "交叉驗證",
-  "en": "Cross-Validation",
-  "def": "把資料輪流切成訓練與驗證組，更可靠地評估模型表現。",
+  "id": "99",
+  "zh": "P 值",
+  "en": "P-value",
+  "def": "假設沒有差異時，出現目前或更極端結果的機率",
   "stage": 3
  },
  {
-  "id": "62",
-  "zh": "混淆矩陣",
-  "en": "Confusion Matrix",
-  "def": "用表格列出預測正確與錯誤的各類數量，評估分類模型。",
+  "id": "210",
+  "zh": "常態分佈",
+  "en": "Normal Distribution",
+  "def": "中間高、兩側對稱遞減的鐘形資料分佈",
   "stage": 3
  },
  {
-  "id": "63",
-  "zh": "梯度下降",
-  "en": "Gradient Descent",
-  "def": "沿著損失下降最快的方向一步步調整參數的最佳化方法。",
+  "id": "209",
+  "zh": "貝氏定理",
+  "en": "Bayes' Theorem",
+  "def": "看到新證據後，用來更新事件發生機率的公式",
   "stage": 3
  },
  {
-  "id": "67",
-  "zh": "激活函數",
-  "en": "Activation Function",
-  "def": "決定神經元輸出的非線性函數，例如 ReLU 或 Sigmoid。",
-  "stage": 3
- },
- {
-  "id": "68",
-  "zh": "反向傳播",
-  "en": "Backpropagation",
-  "def": "從輸出誤差往回計算各層梯度，用來更新神經網路權重。",
-  "stage": 3
- },
- {
-  "id": "89",
-  "zh": "詞嵌入",
-  "en": "Word Embedding",
-  "def": "把詞語轉成向量，讓語意相近的詞在空間中彼此靠近。",
+  "id": "101",
+  "zh": "多重共線性",
+  "en": "Multicollinearity",
+  "def": "多個輸入變數彼此高度相關，使係數估計不穩定",
   "stage": 3
  },
  {
   "id": "104",
   "zh": "維度災難",
   "en": "Curse of Dimensionality",
-  "def": "資料維度越多，資料越稀疏，模型越難學好的現象。",
+  "def": "特徵維度越多，資料越稀疏，模型越難學好",
   "stage": 3
  },
  {
-  "id": "154",
-  "zh": "低秩適配",
-  "en": "Low-Rank Adaptation",
-  "def": "只訓練少量低秩矩陣就能微調大模型，省算力又省記憶體。",
+  "id": "49",
+  "zh": "決策樹",
+  "en": "Decision Tree",
+  "def": "用一連串條件判斷，逐層分支得出預測的模型",
   "stage": 3
  },
  {
-  "id": "165",
-  "zh": "人類回饋強化學習",
-  "en": "Reinforcement Learning from Human Feedback",
-  "def": "用人類對回答的偏好打分來訓練模型，使輸出更符合人意。",
+  "id": "50",
+  "zh": "隨機森林",
+  "en": "Random Forest",
+  "def": "訓練許多棵決策樹，再用投票或平均得出結果",
   "stage": 3
  },
  {
-  "id": "212",
-  "zh": "知識蒸餾",
-  "en": "Knowledge Distillation",
-  "def": "讓小模型學習大模型的輸出，保留能力同時縮小體積。",
+  "id": "51",
+  "zh": "支持向量機",
+  "en": "Support Vector Machine",
+  "def": "找出能讓兩類資料間隔最大的分界線",
   "stage": 3
  },
  {
-  "id": "214",
-  "zh": "量化",
-  "en": "Quantization",
-  "def": "降低模型數值精度（如 16 位元轉 4 位元）以減少運算量。",
+  "id": "589",
+  "zh": "邏輯迴歸",
+  "en": "Logistic regression",
+  "def": "用 S 型函數把線性結果轉成機率的分類方法",
   "stage": 3
  },
  {
-  "id": "236",
-  "zh": "困惑度",
-  "en": "Perplexity",
-  "def": "衡量語言模型預測下一個字有多困惑的指標，越低越好。",
+  "id": "53",
+  "zh": "過度擬合",
+  "en": "Overfitting",
+  "def": "模型把訓練資料記得太死，遇到新資料就表現變差",
+  "stage": 3
+ },
+ {
+  "id": "55",
+  "zh": "正則化",
+  "en": "Regularization",
+  "def": "在訓練時加入懲罰，避免模型過度複雜",
+  "stage": 3
+ },
+ {
+  "id": "831",
+  "zh": "K 折交叉驗證",
+  "en": "K-Fold Cross-Validation",
+  "def": "把資料分成 K 份，輪流當驗證集來評估模型",
+  "stage": 3
+ },
+ {
+  "id": "62",
+  "zh": "混淆矩陣",
+  "en": "Confusion Matrix",
+  "def": "用表格對照預測與實際類別，看出各種對錯數量",
+  "stage": 3
+ },
+ {
+  "id": "299",
+  "zh": "受試者工作特徵曲線",
+  "en": "Receiver Operating Characteristic",
+  "def": "呈現不同門檻下，真陽性率與偽陽性率變化的曲線",
+  "stage": 3
+ },
+ {
+  "id": "63",
+  "zh": "梯度下降",
+  "en": "Gradient Descent",
+  "def": "沿著誤差下降最快的方向，逐步調整模型參數",
+  "stage": 3
+ },
+ {
+  "id": "68",
+  "zh": "反向傳播",
+  "en": "Backpropagation",
+  "def": "把輸出誤差由後往前傳，算出各參數該怎麼調整",
+  "stage": 3
+ },
+ {
+  "id": "247",
+  "zh": "早停法",
+  "en": "Early Stopping",
+  "def": "驗證成績不再進步時就停止訓練，避免過度擬合",
+  "stage": 3
+ },
+ {
+  "id": "428",
+  "zh": "降維技術",
+  "en": "Dimensionality Reduction",
+  "def": "減少特徵數量，同時盡量保留資料的重要資訊",
   "stage": 3
  },
  {
   "id": "268",
   "zh": "夏普利加性解釋",
   "en": "Shapley Additive Explanations",
-  "def": "用賽局理論計算每個特徵對預測結果的貢獻度。",
+  "def": "依賽局理論，計算每個特徵對預測結果的貢獻",
   "stage": 3
  },
  {
-  "id": "548",
-  "zh": "交併比",
-  "en": "Intersection over Union",
-  "def": "預測框和真實框重疊面積占聯集面積的比例，評估偵測準度。",
+  "id": "27",
+  "zh": "聯邦學習",
+  "en": "Federated Learning",
+  "def": "資料留在各自裝置，只交換模型更新來共同訓練",
   "stage": 3
  },
  {
-  "id": "686",
-  "zh": "自我監督學習",
-  "en": "Self-supervised Learning",
-  "def": "從資料本身自動產生學習目標，不需大量人工標註。",
+  "id": "128",
+  "zh": "模型漂移",
+  "en": "Model Drift",
+  "def": "上線後資料或環境改變，使模型表現逐漸變差",
   "stage": 3
  },
  {
-  "id": "908",
-  "zh": "直接偏好優化",
-  "en": "Direct Preference Optimization",
-  "def": "直接用人類偏好的回答配對訓練模型，不必另建獎勵模型。",
-  "stage": 3
- },
- {
-  "id": "912",
-  "zh": "混合專家模型",
-  "en": "Mixture of Experts",
-  "def": "由多個專家子網路組成，每次只啟用部分專家以提升效率。",
-  "stage": 3
- },
- {
-  "id": "929",
-  "zh": "災難性遺忘",
-  "en": "Catastrophic Forgetting",
-  "def": "模型學新任務後，把原本學會的知識大量遺忘的現象。",
-  "stage": 3
- },
- {
-  "id": "1016",
-  "zh": "機器反學習",
-  "en": "Machine Unlearning",
-  "def": "讓已訓練模型「忘掉」特定資料的影響，用於隱私或刪除權。",
+  "id": "695",
+  "zh": "數據治理",
+  "en": "Data Governance",
+  "def": "訂定資料的權責、品質與使用規則並持續管理",
   "stage": 3
  }
 ]
