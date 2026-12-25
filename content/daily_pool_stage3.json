@@ -1,212 +1,212 @@
 [
  {
-  "id": "33",
-  "zh": "擷取轉換載入",
-  "en": "Extract, Transform, Load",
-  "def": "把資料從來源取出、整理轉換後，存入目標系統的流程",
+  "id": "32",
+  "zh": "資料科學",
+  "en": "Data Science",
+  "def": "運用資料、統計與計算方法解決問題的領域。",
   "stage": 3
  },
  {
-  "id": "300",
-  "zh": "資料血緣",
-  "en": "Data Lineage",
-  "def": "記錄資料從哪裡來、經過哪些處理、流到哪裡去",
-  "stage": 3
- },
- {
-  "id": "38",
-  "zh": "特徵工程",
-  "en": "Feature Engineering",
-  "def": "把原始資料加工成模型更容易學習的輸入欄位",
+  "id": "35",
+  "zh": "資料標註",
+  "en": "Data Labeling",
+  "def": "為資料加上類別或答案，供模型學習使用。",
   "stage": 3
  },
  {
   "id": "37",
   "zh": "插補法",
   "en": "Imputation",
-  "def": "用合理的估計值填補資料中缺漏的部分",
+  "def": "以合理估計值補上資料中的缺漏。",
   "stage": 3
  },
  {
-  "id": "295",
-  "zh": "特徵縮放",
-  "en": "Feature Scaling",
-  "def": "把不同單位的數值調整到相近範圍，避免大數字主導",
+  "id": "38",
+  "zh": "特徵工程",
+  "en": "Feature Engineering",
+  "def": "整理或轉換資料，產生有助模型學習的特徵。",
   "stage": 3
  },
  {
-  "id": "296",
-  "zh": "獨熱編碼",
-  "en": "One-Hot Encoding",
-  "def": "把類別轉成只有一格是 1、其餘是 0 的向量",
-  "stage": 3
- },
- {
-  "id": "267",
-  "zh": "合成少數類過採樣技術",
-  "en": "Synthetic Minority Over-sampling Technique",
-  "def": "在少數類別樣本之間產生新樣本，改善資料不平衡",
-  "stage": 3
- },
- {
-  "id": "98",
-  "zh": "假設檢定",
-  "en": "Hypothesis Testing",
-  "def": "用樣本數據判斷某個假設是否有足夠證據推翻",
-  "stage": 3
- },
- {
-  "id": "99",
-  "zh": "P 值",
-  "en": "P-value",
-  "def": "假設沒有差異時，出現目前或更極端結果的機率",
-  "stage": 3
- },
- {
-  "id": "210",
-  "zh": "常態分佈",
-  "en": "Normal Distribution",
-  "def": "中間高、兩側對稱遞減的鐘形資料分佈",
-  "stage": 3
- },
- {
-  "id": "209",
-  "zh": "貝氏定理",
-  "en": "Bayes' Theorem",
-  "def": "看到新證據後，用來更新事件發生機率的公式",
-  "stage": 3
- },
- {
-  "id": "101",
-  "zh": "多重共線性",
-  "en": "Multicollinearity",
-  "def": "多個輸入變數彼此高度相關，使係數估計不穩定",
-  "stage": 3
- },
- {
-  "id": "104",
-  "zh": "維度災難",
-  "en": "Curse of Dimensionality",
-  "def": "特徵維度越多，資料越稀疏，模型越難學好",
+  "id": "40",
+  "zh": "標準化",
+  "en": "Standardization",
+  "def": "轉換數值，使資料平均值為零且尺度相近。",
   "stage": 3
  },
  {
   "id": "49",
   "zh": "決策樹",
   "en": "Decision Tree",
-  "def": "用一連串條件判斷，逐層分支得出預測的模型",
+  "def": "依條件逐步分支，完成分類或數值預測。",
   "stage": 3
  },
  {
   "id": "50",
   "zh": "隨機森林",
   "en": "Random Forest",
-  "def": "訓練許多棵決策樹，再用投票或平均得出結果",
+  "def": "結合多棵決策樹的結果進行預測。",
   "stage": 3
  },
  {
-  "id": "51",
-  "zh": "支持向量機",
-  "en": "Support Vector Machine",
-  "def": "找出能讓兩類資料間隔最大的分界線",
-  "stage": 3
- },
- {
-  "id": "589",
-  "zh": "邏輯迴歸",
-  "en": "Logistic regression",
-  "def": "用 S 型函數把線性結果轉成機率的分類方法",
+  "id": "52",
+  "zh": "損失函數",
+  "en": "Loss Function",
+  "def": "衡量模型預測與正確答案差距的函數。",
   "stage": 3
  },
  {
   "id": "53",
   "zh": "過度擬合",
   "en": "Overfitting",
-  "def": "模型把訓練資料記得太死，遇到新資料就表現變差",
+  "def": "模型過度記住訓練資料，面對新資料表現變差。",
   "stage": 3
  },
  {
   "id": "55",
   "zh": "正則化",
   "en": "Regularization",
-  "def": "在訓練時加入懲罰，避免模型過度複雜",
+  "def": "限制模型複雜度，降低過度擬合的做法。",
   "stage": 3
  },
  {
-  "id": "831",
-  "zh": "K 折交叉驗證",
-  "en": "K-Fold Cross-Validation",
-  "def": "把資料分成 K 份，輪流當驗證集來評估模型",
+  "id": "56",
+  "zh": "超參數",
+  "en": "Hyperparameter",
+  "def": "訓練前設定、用來控制模型學習方式的參數。",
+  "stage": 3
+ },
+ {
+  "id": "57",
+  "zh": "交叉驗證",
+  "en": "Cross-Validation",
+  "def": "輪流切分資料訓練與驗證，以評估模型表現。",
   "stage": 3
  },
  {
   "id": "62",
   "zh": "混淆矩陣",
   "en": "Confusion Matrix",
-  "def": "用表格對照預測與實際類別，看出各種對錯數量",
-  "stage": 3
- },
- {
-  "id": "299",
-  "zh": "受試者工作特徵曲線",
-  "en": "Receiver Operating Characteristic",
-  "def": "呈現不同門檻下，真陽性率與偽陽性率變化的曲線",
+  "def": "整理分類預測正確與錯誤數量的表格。",
   "stage": 3
  },
  {
   "id": "63",
   "zh": "梯度下降",
   "en": "Gradient Descent",
-  "def": "沿著誤差下降最快的方向，逐步調整模型參數",
+  "def": "依損失變化方向逐步調整參數以改善模型。",
+  "stage": 3
+ },
+ {
+  "id": "64",
+  "zh": "學習率",
+  "en": "Learning Rate",
+  "def": "控制每次更新模型參數幅度的設定值。",
   "stage": 3
  },
  {
   "id": "68",
   "zh": "反向傳播",
   "en": "Backpropagation",
-  "def": "把輸出誤差由後往前傳，算出各參數該怎麼調整",
+  "def": "將誤差由後往前傳遞，計算各參數的調整方向。",
   "stage": 3
  },
  {
-  "id": "247",
-  "zh": "早停法",
-  "en": "Early Stopping",
-  "def": "驗證成績不再進步時就停止訓練，避免過度擬合",
+  "id": "96",
+  "zh": "敘述性統計",
+  "en": "Descriptive Statistics",
+  "def": "用摘要數值與圖表描述資料主要特徵。",
   "stage": 3
  },
  {
-  "id": "428",
-  "zh": "降維技術",
-  "en": "Dimensionality Reduction",
-  "def": "減少特徵數量，同時盡量保留資料的重要資訊",
+  "id": "98",
+  "zh": "假設檢定",
+  "en": "Hypothesis Testing",
+  "def": "利用樣本資料判斷是否有足夠證據支持主張。",
   "stage": 3
  },
  {
-  "id": "268",
-  "zh": "夏普利加性解釋",
-  "en": "Shapley Additive Explanations",
-  "def": "依賽局理論，計算每個特徵對預測結果的貢獻",
+  "id": "102",
+  "zh": "資料分佈",
+  "en": "Data Distribution",
+  "def": "描述資料數值出現情形與集中、分散的樣貌。",
   "stage": 3
  },
  {
-  "id": "27",
-  "zh": "聯邦學習",
-  "en": "Federated Learning",
-  "def": "資料留在各自裝置，只交換模型更新來共同訓練",
+  "id": "103",
+  "zh": "異常值檢測",
+  "en": "Outlier Detection",
+  "def": "找出與資料群體明顯不同的觀測值。",
+  "stage": 3
+ },
+ {
+  "id": "105",
+  "zh": "特徵選擇",
+  "en": "Feature Selection",
+  "def": "從候選資料欄位中挑出較有用的特徵。",
+  "stage": 3
+ },
+ {
+  "id": "280",
+  "zh": "資料管線",
+  "en": "Data Pipeline",
+  "def": "依序自動執行資料收集、處理與傳遞的流程。",
+  "stage": 3
+ },
+ {
+  "id": "690",
+  "zh": "資料品質",
+  "en": "Data Quality",
+  "def": "資料符合正確、完整、一致與可用需求的程度。",
+  "stage": 3
+ },
+ {
+  "id": "274",
+  "zh": "資料不平衡",
+  "en": "Data Imbalance",
+  "def": "不同類別的資料筆數差異過大。",
+  "stage": 3
+ },
+ {
+  "id": "299",
+  "zh": "受試者工作特徵曲線",
+  "en": "Receiver Operating Characteristic",
+  "def": "呈現分類門檻改變時真陽性率與假陽性率的曲線。",
+  "stage": 3
+ },
+ {
+  "id": "589",
+  "zh": "邏輯迴歸",
+  "en": "Logistic regression",
+  "def": "估計資料屬於各分類機率的統計模型。",
+  "stage": 3
+ },
+ {
+  "id": "578",
+  "zh": "泛化能力",
+  "en": "Generalization",
+  "def": "模型將已學到的規律應用於新資料的能力。",
+  "stage": 3
+ },
+ {
+  "id": "829",
+  "zh": "評估指標",
+  "en": "Evaluation Metrics",
+  "def": "用來量化模型預測品質的數值標準。",
   "stage": 3
  },
  {
   "id": "128",
   "zh": "模型漂移",
   "en": "Model Drift",
-  "def": "上線後資料或環境改變，使模型表現逐漸變差",
+  "def": "資料或環境改變，使模型表現隨時間下降。",
   "stage": 3
  },
  {
-  "id": "695",
-  "zh": "數據治理",
-  "en": "Data Governance",
-  "def": "訂定資料的權責、品質與使用規則並持續管理",
+  "id": "100",
+  "zh": "相關係數",
+  "en": "Correlation Coefficient",
+  "def": "用數值表示兩個變數線性關係的方向與強度。",
   "stage": 3
  }
 ]

@@ -187,363 +187,363 @@ window.DAILY_TERM_POOL = [
   "stage": 1
  },
  {
-  "zh": "多模態人工智慧",
-  "en": "Multimodal Artificial Intelligence",
-  "def": "能同時理解與處理文字、影像、聲音等多種資料的AI。",
-  "stage": 2
- },
- {
-  "zh": "歐盟人工智慧法案",
-  "en": "EU AI Act",
-  "def": "歐盟依風險等級規範AI開發與使用的法律。",
-  "stage": 2
- },
- {
-  "zh": "監理沙盒",
-  "en": "Regulatory Sandbox",
-  "def": "在受控範圍內放寬法規，讓新技術先行試驗的機制。",
-  "stage": 2
- },
- {
-  "zh": "長短期記憶網路",
-  "en": "Long Short-Term Memory",
-  "def": "用閘門控制記憶保留，擅長處理長序列資料的神經網路。",
-  "stage": 2
- },
- {
-  "zh": "物件偵測",
-  "en": "Object Detection",
-  "def": "在影像中找出物體位置並判斷類別的技術。",
-  "stage": 2
- },
- {
-  "zh": "命名實體識別",
-  "en": "Named Entity Recognition",
-  "def": "從文字中找出人名、地名、機構等專有名詞。",
-  "stage": 2
- },
- {
-  "zh": "邊緣人工智慧",
-  "en": "Edge AI",
-  "def": "在裝置端就近執行AI運算，降低延遲與傳輸需求。",
-  "stage": 2
- },
- {
-  "zh": "知識圖譜",
-  "en": "Knowledge Graph",
-  "def": "以節點與關係表示知識，方便查詢與推理的結構。",
-  "stage": 2
- },
- {
   "zh": "可行性評估",
   "en": "Feasibility Study",
-  "def": "專案前評估技術、資料、資源與效益是否可行。",
+  "def": "評估專案在技術、資料與資源上是否可行。",
+  "stage": 2
+ },
+ {
+  "zh": "範圍定義",
+  "en": "Scope Definition",
+  "def": "明確界定專案要交付的內容與工作邊界。",
   "stage": 2
  },
  {
   "zh": "利害關係人分析",
   "en": "Stakeholder Analysis",
-  "def": "盤點受專案影響者的需求與影響力以規劃溝通。",
-  "stage": 2
- },
- {
-  "zh": "容器化",
-  "en": "Containerization",
-  "def": "把程式與相依環境打包成容器，到哪都能一致執行。",
-  "stage": 2
- },
- {
-  "zh": "推論延遲",
-  "en": "Inference Latency",
-  "def": "模型從收到輸入到產出結果所花的時間。",
+  "def": "辨識受專案影響或能影響專案的人員與需求。",
   "stage": 2
  },
  {
   "zh": "機器學習營運",
   "en": "Machine Learning Operations",
-  "def": "讓模型開發、部署、監控與更新自動化的實務方法。",
+  "def": "管理模型從開發、部署到監控的完整流程。",
   "stage": 2
  },
  {
   "zh": "A/B 測試",
   "en": "A/B Testing",
-  "def": "同時上線兩個版本，比較實際成效再決定採用哪個。",
+  "def": "比較不同方案在實際使用中的成效差異。",
   "stage": 2
  },
  {
   "zh": "模型壓縮",
   "en": "Model Compression",
-  "def": "以量化、剪枝等方式縮小模型，加快推論並省資源。",
+  "def": "縮小模型或降低運算需求以利部署。",
+  "stage": 2
+ },
+ {
+  "zh": "API 閘道",
+  "en": "API Gateway",
+  "def": "統一管理服務請求、驗證與流量的入口。",
+  "stage": 2
+ },
+ {
+  "zh": "邊緣人工智慧",
+  "en": "Edge AI",
+  "def": "在靠近資料來源的裝置上執行人工智慧。",
+  "stage": 2
+ },
+ {
+  "zh": "推論",
+  "en": "Inference",
+  "def": "使用已訓練模型對新資料產生預測或結果。",
+  "stage": 2
+ },
+ {
+  "zh": "推論延遲",
+  "en": "Inference Latency",
+  "def": "模型收到輸入到回傳推論結果所需的時間。",
+  "stage": 2
+ },
+ {
+  "zh": "吞吐量",
+  "en": "Throughput",
+  "def": "系統在一定時間內能處理的資料或請求量。",
   "stage": 2
  },
  {
   "zh": "向量資料庫",
   "en": "Vector Database",
-  "def": "儲存向量並快速找出語意相近內容的資料庫。",
+  "def": "儲存並搜尋向量表示資料的資料庫。",
   "stage": 2
  },
  {
   "zh": "代理人人工智慧",
   "en": "Agentic AI",
-  "def": "能自行規劃步驟、使用工具完成目標的AI系統。",
-  "stage": 2
- },
- {
-  "zh": "模型上下文協定",
-  "en": "Model Context Protocol",
-  "def": "讓AI模型以統一方式連接外部工具與資料的協定。",
+  "def": "能規劃步驟並使用工具完成目標的人工智慧。",
   "stage": 2
  },
  {
   "zh": "函式調用",
   "en": "Function Calling",
-  "def": "模型依需求產生結構化參數去呼叫外部程式功能。",
-  "stage": 2
- },
- {
-  "zh": "指令微調",
-  "en": "Instruction Fine-tuning",
-  "def": "用指令與回答範例再訓練模型，使其更會聽從指示。",
-  "stage": 2
- },
- {
-  "zh": "模型退化",
-  "en": "Model Degradation",
-  "def": "模型上線後因資料改變，準確度隨時間下降。",
-  "stage": 2
- },
- {
-  "zh": "影子人工智慧",
-  "en": "Shadow AI",
-  "def": "員工未經核准私自使用AI工具，帶來資安與合規風險。",
+  "def": "讓模型依需求選擇並呼叫指定程式功能。",
   "stage": 2
  },
  {
   "zh": "人工智慧治理",
   "en": "AI Governance",
-  "def": "確保AI開發使用合法、公平、可問責的制度與流程。",
+  "def": "以制度與責任規範人工智慧的開發和使用。",
   "stage": 2
  },
  {
-  "zh": "混合檢索增強生成",
-  "en": "Hybrid RAG",
-  "def": "結合關鍵字與語意檢索找資料，再交給模型生成回答。",
+  "zh": "模型偏見",
+  "en": "Model Bias",
+  "def": "模型因資料或設計因素對特定群體產生不公平結果。",
   "stage": 2
  },
  {
-  "zh": "KV 快取",
-  "en": "KV Cache",
-  "def": "保存已算過的注意力鍵值，避免重算以加快生成。",
-  "stage": 2
- },
- {
-  "zh": "投機性解碼",
-  "en": "Speculative Decoding",
-  "def": "小模型先猜多個字，大模型一次驗證，加快生成速度。",
-  "stage": 2
- },
- {
-  "zh": "藍綠部署",
-  "en": "Blue-Green Deployment",
-  "def": "新舊兩套環境並存，切換流量上線，出錯可立即退回。",
-  "stage": 2
- },
- {
-  "zh": "視覺變換器",
-  "en": "Vision Transformer",
-  "def": "把影像切成小塊，用Transformer架構辨識影像。",
+  "zh": "資料品質風險",
+  "en": "Data Quality Risk",
+  "def": "資料錯誤、不完整或不一致造成的專案風險。",
   "stage": 2
  },
  {
   "zh": "資料漂移",
   "en": "Data Drift",
-  "def": "上線後輸入資料分布與訓練時不同，影響模型表現。",
+  "def": "實際輸入資料的特性隨時間偏離訓練資料。",
   "stage": 2
  },
  {
-  "zh": "風險緩解",
-  "en": "Mitigation",
-  "def": "採取措施降低風險發生機率或影響程度。",
+  "zh": "概念漂移",
+  "en": "Concept Drift",
+  "def": "輸入資料與目標結果之間的關係隨時間改變。",
   "stage": 2
  },
  {
-  "zh": "擷取轉換載入",
-  "en": "Extract, Transform, Load",
-  "def": "把資料從來源取出、整理轉換後，存入目標系統的流程",
+  "zh": "風險管理計畫",
+  "en": "Risk Management Plan",
+  "def": "記錄風險、負責人及應對方式的執行計畫。",
+  "stage": 2
+ },
+ {
+  "zh": "模型漂移監控",
+  "en": "Model Drift Monitoring",
+  "def": "持續檢查模型表現是否因環境變化而下降。",
+  "stage": 2
+ },
+ {
+  "zh": "人工評估",
+  "en": "Human Evaluation",
+  "def": "由人員依準則檢視模型輸出品質與適切性。",
+  "stage": 2
+ },
+ {
+  "zh": "技術可行性",
+  "en": "Technical Feasibility",
+  "def": "確認現有技術能否支援專案所需功能與效能。",
+  "stage": 2
+ },
+ {
+  "zh": "資料可行性",
+  "en": "Data Feasibility",
+  "def": "確認所需資料是否可取得且品質足以使用。",
+  "stage": 2
+ },
+ {
+  "zh": "資源可行性",
+  "en": "Resource Feasibility",
+  "def": "評估人力、設備、時間與預算是否足夠。",
+  "stage": 2
+ },
+ {
+  "zh": "評估準則",
+  "en": "Evaluation Criteria",
+  "def": "用來衡量方案或模型是否達成目標的標準。",
+  "stage": 2
+ },
+ {
+  "zh": "小語言模型",
+  "en": "Small Language Model",
+  "def": "參數規模較小、較易部署的語言模型。",
+  "stage": 2
+ },
+ {
+  "zh": "混合檢索增強生成",
+  "en": "Hybrid RAG",
+  "def": "結合多種檢索方式找資料，再供模型生成回答。",
+  "stage": 2
+ },
+ {
+  "zh": "容器化",
+  "en": "Containerization",
+  "def": "將程式與依賴封裝，讓不同環境能一致執行。",
+  "stage": 2
+ },
+ {
+  "zh": "工業級部署",
+  "en": "Industrial Deployment",
+  "def": "將人工智慧系統部署至符合產業需求的正式環境。",
+  "stage": 2
+ },
+ {
+  "zh": "資料科學",
+  "en": "Data Science",
+  "def": "運用資料、統計與計算方法解決問題的領域。",
   "stage": 3
  },
  {
-  "zh": "資料血緣",
-  "en": "Data Lineage",
-  "def": "記錄資料從哪裡來、經過哪些處理、流到哪裡去",
-  "stage": 3
- },
- {
-  "zh": "特徵工程",
-  "en": "Feature Engineering",
-  "def": "把原始資料加工成模型更容易學習的輸入欄位",
+  "zh": "資料標註",
+  "en": "Data Labeling",
+  "def": "為資料加上類別或答案，供模型學習使用。",
   "stage": 3
  },
  {
   "zh": "插補法",
   "en": "Imputation",
-  "def": "用合理的估計值填補資料中缺漏的部分",
+  "def": "以合理估計值補上資料中的缺漏。",
   "stage": 3
  },
  {
-  "zh": "特徵縮放",
-  "en": "Feature Scaling",
-  "def": "把不同單位的數值調整到相近範圍，避免大數字主導",
+  "zh": "特徵工程",
+  "en": "Feature Engineering",
+  "def": "整理或轉換資料，產生有助模型學習的特徵。",
   "stage": 3
  },
  {
-  "zh": "獨熱編碼",
-  "en": "One-Hot Encoding",
-  "def": "把類別轉成只有一格是 1、其餘是 0 的向量",
-  "stage": 3
- },
- {
-  "zh": "合成少數類過採樣技術",
-  "en": "Synthetic Minority Over-sampling Technique",
-  "def": "在少數類別樣本之間產生新樣本，改善資料不平衡",
-  "stage": 3
- },
- {
-  "zh": "假設檢定",
-  "en": "Hypothesis Testing",
-  "def": "用樣本數據判斷某個假設是否有足夠證據推翻",
-  "stage": 3
- },
- {
-  "zh": "P 值",
-  "en": "P-value",
-  "def": "假設沒有差異時，出現目前或更極端結果的機率",
-  "stage": 3
- },
- {
-  "zh": "常態分佈",
-  "en": "Normal Distribution",
-  "def": "中間高、兩側對稱遞減的鐘形資料分佈",
-  "stage": 3
- },
- {
-  "zh": "貝氏定理",
-  "en": "Bayes' Theorem",
-  "def": "看到新證據後，用來更新事件發生機率的公式",
-  "stage": 3
- },
- {
-  "zh": "多重共線性",
-  "en": "Multicollinearity",
-  "def": "多個輸入變數彼此高度相關，使係數估計不穩定",
-  "stage": 3
- },
- {
-  "zh": "維度災難",
-  "en": "Curse of Dimensionality",
-  "def": "特徵維度越多，資料越稀疏，模型越難學好",
+  "zh": "標準化",
+  "en": "Standardization",
+  "def": "轉換數值，使資料平均值為零且尺度相近。",
   "stage": 3
  },
  {
   "zh": "決策樹",
   "en": "Decision Tree",
-  "def": "用一連串條件判斷，逐層分支得出預測的模型",
+  "def": "依條件逐步分支，完成分類或數值預測。",
   "stage": 3
  },
  {
   "zh": "隨機森林",
   "en": "Random Forest",
-  "def": "訓練許多棵決策樹，再用投票或平均得出結果",
+  "def": "結合多棵決策樹的結果進行預測。",
   "stage": 3
  },
  {
-  "zh": "支持向量機",
-  "en": "Support Vector Machine",
-  "def": "找出能讓兩類資料間隔最大的分界線",
-  "stage": 3
- },
- {
-  "zh": "邏輯迴歸",
-  "en": "Logistic regression",
-  "def": "用 S 型函數把線性結果轉成機率的分類方法",
+  "zh": "損失函數",
+  "en": "Loss Function",
+  "def": "衡量模型預測與正確答案差距的函數。",
   "stage": 3
  },
  {
   "zh": "過度擬合",
   "en": "Overfitting",
-  "def": "模型把訓練資料記得太死，遇到新資料就表現變差",
+  "def": "模型過度記住訓練資料，面對新資料表現變差。",
   "stage": 3
  },
  {
   "zh": "正則化",
   "en": "Regularization",
-  "def": "在訓練時加入懲罰，避免模型過度複雜",
+  "def": "限制模型複雜度，降低過度擬合的做法。",
   "stage": 3
  },
  {
-  "zh": "K 折交叉驗證",
-  "en": "K-Fold Cross-Validation",
-  "def": "把資料分成 K 份，輪流當驗證集來評估模型",
+  "zh": "超參數",
+  "en": "Hyperparameter",
+  "def": "訓練前設定、用來控制模型學習方式的參數。",
+  "stage": 3
+ },
+ {
+  "zh": "交叉驗證",
+  "en": "Cross-Validation",
+  "def": "輪流切分資料訓練與驗證，以評估模型表現。",
   "stage": 3
  },
  {
   "zh": "混淆矩陣",
   "en": "Confusion Matrix",
-  "def": "用表格對照預測與實際類別，看出各種對錯數量",
-  "stage": 3
- },
- {
-  "zh": "受試者工作特徵曲線",
-  "en": "Receiver Operating Characteristic",
-  "def": "呈現不同門檻下，真陽性率與偽陽性率變化的曲線",
+  "def": "整理分類預測正確與錯誤數量的表格。",
   "stage": 3
  },
  {
   "zh": "梯度下降",
   "en": "Gradient Descent",
-  "def": "沿著誤差下降最快的方向，逐步調整模型參數",
+  "def": "依損失變化方向逐步調整參數以改善模型。",
+  "stage": 3
+ },
+ {
+  "zh": "學習率",
+  "en": "Learning Rate",
+  "def": "控制每次更新模型參數幅度的設定值。",
   "stage": 3
  },
  {
   "zh": "反向傳播",
   "en": "Backpropagation",
-  "def": "把輸出誤差由後往前傳，算出各參數該怎麼調整",
+  "def": "將誤差由後往前傳遞，計算各參數的調整方向。",
   "stage": 3
  },
  {
-  "zh": "早停法",
-  "en": "Early Stopping",
-  "def": "驗證成績不再進步時就停止訓練，避免過度擬合",
+  "zh": "敘述性統計",
+  "en": "Descriptive Statistics",
+  "def": "用摘要數值與圖表描述資料主要特徵。",
   "stage": 3
  },
  {
-  "zh": "降維技術",
-  "en": "Dimensionality Reduction",
-  "def": "減少特徵數量，同時盡量保留資料的重要資訊",
+  "zh": "假設檢定",
+  "en": "Hypothesis Testing",
+  "def": "利用樣本資料判斷是否有足夠證據支持主張。",
   "stage": 3
  },
  {
-  "zh": "夏普利加性解釋",
-  "en": "Shapley Additive Explanations",
-  "def": "依賽局理論，計算每個特徵對預測結果的貢獻",
+  "zh": "資料分佈",
+  "en": "Data Distribution",
+  "def": "描述資料數值出現情形與集中、分散的樣貌。",
   "stage": 3
  },
  {
-  "zh": "聯邦學習",
-  "en": "Federated Learning",
-  "def": "資料留在各自裝置，只交換模型更新來共同訓練",
+  "zh": "異常值檢測",
+  "en": "Outlier Detection",
+  "def": "找出與資料群體明顯不同的觀測值。",
+  "stage": 3
+ },
+ {
+  "zh": "特徵選擇",
+  "en": "Feature Selection",
+  "def": "從候選資料欄位中挑出較有用的特徵。",
+  "stage": 3
+ },
+ {
+  "zh": "資料管線",
+  "en": "Data Pipeline",
+  "def": "依序自動執行資料收集、處理與傳遞的流程。",
+  "stage": 3
+ },
+ {
+  "zh": "資料品質",
+  "en": "Data Quality",
+  "def": "資料符合正確、完整、一致與可用需求的程度。",
+  "stage": 3
+ },
+ {
+  "zh": "資料不平衡",
+  "en": "Data Imbalance",
+  "def": "不同類別的資料筆數差異過大。",
+  "stage": 3
+ },
+ {
+  "zh": "受試者工作特徵曲線",
+  "en": "Receiver Operating Characteristic",
+  "def": "呈現分類門檻改變時真陽性率與假陽性率的曲線。",
+  "stage": 3
+ },
+ {
+  "zh": "邏輯迴歸",
+  "en": "Logistic regression",
+  "def": "估計資料屬於各分類機率的統計模型。",
+  "stage": 3
+ },
+ {
+  "zh": "泛化能力",
+  "en": "Generalization",
+  "def": "模型將已學到的規律應用於新資料的能力。",
+  "stage": 3
+ },
+ {
+  "zh": "評估指標",
+  "en": "Evaluation Metrics",
+  "def": "用來量化模型預測品質的數值標準。",
   "stage": 3
  },
  {
   "zh": "模型漂移",
   "en": "Model Drift",
-  "def": "上線後資料或環境改變，使模型表現逐漸變差",
+  "def": "資料或環境改變，使模型表現隨時間下降。",
   "stage": 3
  },
  {
-  "zh": "數據治理",
-  "en": "Data Governance",
-  "def": "訂定資料的權責、品質與使用規則並持續管理",
+  "zh": "相關係數",
+  "en": "Correlation Coefficient",
+  "def": "用數值表示兩個變數線性關係的方向與強度。",
   "stage": 3
  }
 ];
